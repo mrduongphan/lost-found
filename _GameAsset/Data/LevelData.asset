@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64629b8a15f82474f96292f0519d4a8f, type: 3}
+  m_Name: LevelData
+  m_EditorClassIdentifier: 
+  levelPrefab:
+  - {fileID: 0}
+  - {fileID: 9012736461393318319, guid: 43e287879e017174fb639c2e158df64e, type: 3}
+  - {fileID: 5397241332844594179, guid: eeb534c784bed4badb27edc2b1ac3e9f, type: 3}
+  - {fileID: 2738317488989588101, guid: 75c43185382046f458d29048cd8e82fd, type: 3}
+  - {fileID: 5810237224928387380, guid: 736f88b3beb9f4941b1e62d3d5874227, type: 3}
+  - {fileID: 6878520348635162823, guid: a3cf4f2994a3dcb46825a47e733aa8e2, type: 3}
+  - {fileID: 2692079746576756337, guid: c87dd6a5bda355947ae88032953133e0, type: 3}
+  - {fileID: 4847724187321261989, guid: beb864bdbca6fee4688be077d8d2104b, type: 3}
+  - {fileID: 5620303993487155618, guid: c29690ede0b474f7daa8b73a5c5187cd, type: 3}
+  - {fileID: 285584485638237827, guid: bd36be80643333949bd50192ff1a3a8c, type: 3}
+  - {fileID: 6551881312859414499, guid: 5449c88de43514bbb8ba4d86d2f1605e, type: 3}
+  - {fileID: 3917697334377528405, guid: be825133541f1d0459d1711cc5d191ae, type: 3}
+  - {fileID: 9019368765676627961, guid: a8575b40102e84a7aae5a463865c0fba, type: 3}
+  - {fileID: 2022827887102836420, guid: 05b4a4602efc2483bbeba8cc8ea41bf3, type: 3}
+  - {fileID: 7688917633735096465, guid: 8df085f99f3a64021b0ed48ad44a29b8, type: 3}
+  - {fileID: 296420301707124298, guid: cca33b147008f4b32829d65bb48b417f, type: 3}
+  - {fileID: 1112770592031410012, guid: 0cc197e1519d5423c9d1fa056fcd2d4a, type: 3}
+  - {fileID: 1510756828682076200, guid: dc075d210e65b4c0c95d28237d9fa672, type: 3}
+  - {fileID: 3987296392362095836, guid: 1d061b013c5c24590847433ff986de96, type: 3}
+  - {fileID: 4013116309207259212, guid: 58d88f7b6a4174886aad019a8595188d, type: 3}
+  - {fileID: 4326468424521138756, guid: e1b667c3f7e9e4cc5b7d8f207414a723, type: 3}
+  levelName: 

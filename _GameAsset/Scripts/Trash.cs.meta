@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/SimpleToon/Scripts/SelfRotation.cs.meta
+guid: c5521b036052d3145b128466b8988d99
+========
+guid: 5fd4bc37ec6f542498e97752c7c8fc6e
+>>>>>>>> 41a26a41e0c1b3fe6958046a7473bab033ccf55c:Assets/Scripts/Destoy.cs.meta
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
